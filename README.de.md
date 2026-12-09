@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](README.md) · 🇩🇪 Deutsch
 
-> **Zu diesem Repository:** Es stellt nur die Web-App für iPhone/iPad über GitHub Pages bereit (dafür muss ein Repo im kostenlosen Konto öffentlich sein). Die Einzeldatei-App zum Herunterladen mit ausführlicher Anleitung liegt in einem eigenen, privaten Repository: `arbeitszeiterfassung`.
+> **Zu diesem Repository:** Es stellt nur die Web-App für iPhone/iPad über GitHub Pages bereit. Die Einzeldatei-App zum Herunterladen mit ausführlicher Anleitung und Screenshots liegt in [`arbeitszeiterfassung`](https://github.com/darkaivisions/arbeitszeiterfassung).
 
 Zeiterfassung, Überstunden und Projektstunden. Läuft komplett im Browser, auch offline.
 

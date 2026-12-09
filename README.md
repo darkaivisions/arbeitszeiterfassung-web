@@ -2,7 +2,7 @@
 
 🇬🇧 English · 🇩🇪 [Deutsche Version](README.de.md)
 
-> **About this repository:** It only hosts the web app for iPhone/iPad via GitHub Pages (which requires a public repository on a free account). The downloadable single-file app with full documentation lives in a separate, private repository: `arbeitszeiterfassung`.
+> **About this repository:** It only hosts the web app for iPhone/iPad via GitHub Pages. The downloadable single-file app with full documentation and screenshots lives in [`arbeitszeiterfassung`](https://github.com/darkaivisions/arbeitszeiterfassung).
 
 Working hours, overtime and project hours. Runs entirely in the browser, including offline. The interface is available in English and German.
 
