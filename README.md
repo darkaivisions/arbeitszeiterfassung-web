@@ -2,9 +2,11 @@
 
 🇬🇧 English · 🇩🇪 [Deutsche Version](README.de.md)
 
+> **About this repository:** It only hosts the web app for iPhone/iPad via GitHub Pages (which requires a public repository on a free account). The downloadable single-file app with full documentation lives in a separate, private repository: `arbeitszeiterfassung`.
+
 Working hours, overtime and project hours. Runs entirely in the browser, including offline. The interface is available in English and German.
 
-**Open the app:** https://darkaivisions.github.io/arbeitszeit/
+**Open the app:** https://darkaivisions.github.io/arbeitszeiterfassung-web/
 
 > The app is built for **Germany**: it includes the public and school holidays of all 16 federal states and hints based on the German Working Hours Act.
 
