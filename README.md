@@ -1,30 +1,41 @@
-# Arbeitszeiterfassung – Web-App
+# Time Tracking – Web App
 
-Zeiterfassung, Überstunden und Projektstunden. Läuft komplett im Browser, auch offline.
+🇬🇧 English · 🇩🇪 [Deutsche Version](README.de.md)
 
-**App öffnen:** https://darkaivisions.github.io/arbeitszeit/
+Working hours, overtime and project hours. Runs entirely in the browser, including offline. The interface is available in English and German.
 
-## Auf iPhone und iPad installieren
+**Open the app:** https://darkaivisions.github.io/arbeitszeit/
 
-1. Den Link oben in **Safari** öffnen.
-2. Unten auf **Teilen** (□↑) tippen → **Zum Home-Bildschirm**.
-3. Die App ab jetzt **nur über das Symbol auf dem Home-Bildschirm** starten: Sie läuft dann wie eine normale App, auch ohne Internet.
+> The app is built for **Germany**: it includes the public and school holidays of all 16 federal states and hints based on the German Working Hours Act.
 
-> Wichtig: Die Daten der Home-Bildschirm-App sind getrennt von einem Safari-Tab. Immer über das Symbol öffnen.
+## Install on iPhone and iPad
 
-**Mit dem PC abgleichen:** In der App *Einstellungen → Cloud-Sync → „Cloud-Datei abgleichen …“* und im Cloud-Ordner (iCloud Drive, OneDrive, Dropbox …) die Datei `arbeitszeit-sync.json` wählen. Die aktualisierte Datei danach über *Teilen → In Dateien sichern* in denselben Ordner legen und die alte ersetzen.
+1. Open the link above in **Safari**.
+2. Tap **Share** (□↑), then **Add to Home Screen**.
+3. From now on, start the app **only from the Home Screen icon**. It runs like a normal app, even without internet.
 
-## Am PC oder Mac
+> Important: the Home Screen app keeps its data separate from a Safari tab. Always open the app from the icon.
 
-Hier funktioniert die Web-App ebenfalls. Für den **automatischen** Cloud-Sync über einen Ordner wird **Chrome oder Edge** benötigt.
+**Syncing with your PC:**
+1. In the app, go to *Settings → Cloud sync → “Sync cloud file …”*.
+2. In your cloud folder (iCloud Drive, OneDrive, Dropbox …), choose the file `arbeitszeit-sync.json`.
+3. Save the updated file back to the same folder via *Share → Save to Files*, replacing the old one.
 
-## Datenschutz
+## On a PC or Mac
 
-- Diese Seite liefert **nur das Programm** aus. Es enthält keine Daten.
-- Alles, was du einträgst, bleibt **auf deinem Gerät** (Datenbank des Browsers) bzw. in deinem eigenen Cloud-Ordner.
-- Es gibt keinen Server, kein Konto, kein Tracking und keine Werbung. GitHub Pages protokolliert wie jeder Webserver technische Zugriffe (z. B. IP-Adresse), sieht aber keine Inhalte der App.
-- Optional lassen sich Cloud-Datei, Sicherungen und Exporte mit einem Passwort verschlüsseln (AES-256).
+The web app works here as well. **Automatic** cloud sync via a folder requires **Chrome or Edge**.
 
-## Lizenz
+## Language
+
+The app follows your device language. You can switch it any time under *Settings → Theme → Sprache / Language*.
+
+## Privacy
+
+- This site only delivers **the program**. It contains no data.
+- Everything you enter stays **on your device** (in the browser’s database) or in your own cloud folder.
+- There is no server, no account, no tracking and no advertising. Like any web server, GitHub Pages logs technical access data such as IP addresses, but it never sees what you enter in the app.
+- Optionally, the cloud file, backups and exports can be encrypted with a password (AES-256).
+
+## License
 
 [MIT](LICENSE)

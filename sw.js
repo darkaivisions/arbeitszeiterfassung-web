@@ -1,6 +1,6 @@
 // Offline-Cache: Die App startet sofort aus dem Cache; eine neue Version wird im Hintergrund geladen
 // und ist beim nächsten Start aktiv. Deine Daten liegen NICHT hier, sondern in der Datenbank des Browsers.
-const CACHE = 'arbeitszeit-v1';
+const CACHE = 'arbeitszeit-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
